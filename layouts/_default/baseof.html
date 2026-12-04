@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+<style>
+body{font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;max-width:720px;margin:0 auto;padding:24px 16px;line-height:1.8;color:#222}
+a{color:#0b5cad}
+header{border-bottom:1px solid #ddd;margin-bottom:24px;padding-bottom:8px}
+header .site{font-size:20px;font-weight:bold}
+header .site a{color:#222;text-decoration:none}
+.post-list{list-style:none;padding:0}
+.post-list li{margin:12px 0}
+.date{color:#777;font-size:14px}
+footer{border-top:1px solid #ddd;margin-top:40px;padding-top:8px;color:#777;font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="site"><a href="/">{{ .Site.Title }}</a></div></header>
+<main>{{ block "main" . }}{{ end }}</main>
+<footer>p.majimeka.com</footer>
+</body>
+</html>

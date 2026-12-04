@@ -1,0 +1,12 @@
+baseURL = "https://p.majimeka.com/"
+languageCode = "ja-jp"
+title = "p.majimeka（仮）"
+enableRobotsTXT = true
+
+[params]
+  description = "調べたことを、ちょっと置いておくための個人ブログ。公式情報優先、確認日つき。"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false
